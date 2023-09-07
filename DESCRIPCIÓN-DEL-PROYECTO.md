@@ -1,0 +1,1 @@
+La idea surge a raíz de que durante la experiencia del COVID-19 en el Poder Judicial nos vimos obligados a gestionar turnos para que los abogados vayan a las audiencias y se crucen con la menor cantidad de gente posible, por eso, pensé que sería útil hacer un sistema de turnos para el día a día, mejorando así la organización del poder judicial. 
